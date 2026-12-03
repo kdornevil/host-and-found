@@ -1,0 +1,6 @@
+.DS_Store
+.claude/projects-announcements-last-read.md
+.codex/projects-announcements-last-read.md
+.codex/announcements-last-read.md
+.build/
+.swiftpm/
