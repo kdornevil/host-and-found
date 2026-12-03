@@ -58,7 +58,7 @@ public enum ServerStoreError: LocalizedError {
         case .unableToSave:
             "The server changes could not be saved. Check that the app can write to its folder in Application Support."
         case .changedOnDisk:
-            "Saved servers changed. Quit and reopen Mac Server Connect, then try again."
+            "Saved servers changed. Quit and reopen Host & Found, then try again."
         }
     }
 }

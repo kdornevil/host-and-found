@@ -9,15 +9,16 @@ fi
 mkdir -p -- "$1"
 output_dir="$(cd -- "$1" && pwd)"
 repo_dir="$(cd -- "$(dirname -- "$0")/.." && pwd)"
-app_path="$output_dir/Mac Server Connect.app"
+app_name="Host & Found.app"
+app_path="$output_dir/$app_name"
 
 cd "$repo_dir"
 swift build --scratch-path "$output_dir/.build" -c release --product MacServerConnect
 binary_dir="$(swift build --scratch-path "$output_dir/.build" -c release --show-bin-path)"
 
-stage_dir="$(mktemp -d "$output_dir/.mac-server-connect.XXXXXXXX")"
+stage_dir="$(mktemp -d "$output_dir/.host-and-found.XXXXXXXX")"
 trap 'if [[ -d "$stage_dir" ]]; then /usr/bin/trash "$stage_dir"; fi' EXIT
-bundle="$stage_dir/Mac Server Connect.app"
+bundle="$stage_dir/$app_name"
 icon_stage="$stage_dir/icon-generation"
 mkdir -p "$bundle/Contents/MacOS" "$bundle/Contents/Resources" "$icon_stage/AppIcon.iconset"
 cat > "$icon_stage/main.swift" <<'SWIFT'

@@ -31,8 +31,8 @@ final class AppDelegate: NSObject, NSApplicationDelegate, NSPopoverDelegate, NSW
         self.statusItem = statusItem
         if let button = statusItem.button {
             button.image = IconArtwork.menuImage()
-            button.toolTip = "Mac Server Connect"
-            button.setAccessibilityLabel("Mac Server Connect")
+            button.toolTip = "Host & Found"
+            button.setAccessibilityLabel("Host & Found")
             button.target = self
             button.action = #selector(togglePopover)
         }

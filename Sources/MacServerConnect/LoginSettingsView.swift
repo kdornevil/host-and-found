@@ -35,7 +35,7 @@ final class LoginSettingsModel: ObservableObject {
             failure = false
             requested = nil
         }
-        if approval && !oldApproval { announce("Allow Mac Server Connect in Login Items to open it when you sign in.") }
+        if approval && !oldApproval { announce("Allow Host & Found in Login Items to open it when you sign in.") }
     }
 
     func setEnabled(_ value: Bool) {
@@ -60,7 +60,7 @@ final class LoginSettingsModel: ObservableObject {
 
 struct LoginSettingsView: View {
     @ObservedObject var model: LoginSettingsModel
-    private let help = "Show Mac Server Connect in the menu bar when you sign in."
+    private let help = "Show Host & Found in the menu bar when you sign in."
 
     var body: some View {
         VStack(alignment: .leading, spacing: 11) {
@@ -79,7 +79,7 @@ struct LoginSettingsView: View {
                     .accessibilityHint(help)
             }
             if model.approval {
-                Text("Allow Mac Server Connect in Login Items to open it when you sign in.")
+                Text("Allow Host & Found in Login Items to open it when you sign in.")
                     .fixedSize(horizontal: false, vertical: true)
                 Button("Open System Settings", action: model.client.openSystemSettings)
                     .focusable()

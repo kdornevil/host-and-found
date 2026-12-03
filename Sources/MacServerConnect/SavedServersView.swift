@@ -68,7 +68,7 @@ struct SavedServersView: View {
             }
 
             keyboardButton(.quit, action: { NSApp.terminate(nil) }) {
-                menuLabel("Quit Mac Server Connect", icon: "power")
+                menuLabel("Quit Host & Found", icon: "power")
             }
             .keyboardShortcut("q", modifiers: .command)
         }

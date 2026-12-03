@@ -97,7 +97,7 @@ enum IconArtwork {
             return true
         }
         image.isTemplate = true
-        image.accessibilityDescription = "Mac Server Connect"
+        image.accessibilityDescription = "Host & Found"
         return image
     }
 }
