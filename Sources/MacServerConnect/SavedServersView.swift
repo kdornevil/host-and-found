@@ -5,11 +5,13 @@ import SwiftUI
 struct SavedServersView: View {
     let model: AppModel
     let manage: () -> Void
+    let settings: () -> Void
     let close: () -> Void
 
     private enum Control: Hashable {
         case server(UUID)
         case manage
+        case settings
         case quit
     }
 
@@ -59,6 +61,10 @@ struct SavedServersView: View {
 
             keyboardButton(.manage, action: manage) {
                 menuLabel("Manage Servers…", icon: "gearshape")
+            }
+
+            keyboardButton(.settings, action: settings) {
+                menuLabel("Settings…", icon: "slider.horizontal.3")
             }
 
             keyboardButton(.quit, action: { NSApp.terminate(nil) }) {

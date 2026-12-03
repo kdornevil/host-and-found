@@ -24,10 +24,10 @@ if CommandLine.arguments.contains("--verification-config") {
         exit(EXIT_FAILURE)
     }
 } else {
-    delegate = AppDelegate(dependencies: liveDependencies())
+    delegate = AppDelegate(dependencies: liveDependencies(), loginItems: .live)
 }
 #else
-delegate = AppDelegate(dependencies: liveDependencies())
+delegate = AppDelegate(dependencies: liveDependencies(), loginItems: .live)
 #endif
 app.delegate = delegate
 app.run()

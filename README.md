@@ -24,6 +24,12 @@ Click the menu bar icon and choose **Manage Servers…**. The list starts empty 
 
 The menu groups connections by host and shows a resolved IP beside a hostname when available. Select a named connection to hand its original address to macOS. The menu closes when macOS accepts the request; an error appears if it rejects it. Finder or Screen Sharing handles authentication and opens the remote session. Choose **Quit Mac Server Connect** in the menu to exit.
 
+## Open at login
+
+Click the menu bar icon, choose **Settings…**, and turn on **Open at Login** to show Mac Server Connect in the menu bar when you sign in. The setting applies to the current account on this Mac. Turn it off to stop opening the app at login. Close Settings with its close button, Escape, or Command-W.
+
+If macOS requires approval, the switch is unavailable. Choose **Open System Settings** and allow Mac Server Connect in Login Items, then return to the app. You can also remove the item in System Settings. If a change fails, the switch shows the state reported by macOS. Try the switch again.
+
 ## Local data and limits
 
 Names and original addresses are stored locally in `~/Library/Application Support/Mac Server Connect/servers.json`. If that file is unreadable or invalid, the app reports the problem instead of replacing it. If another running copy changes the file, quit and reopen the app before retrying a save.
