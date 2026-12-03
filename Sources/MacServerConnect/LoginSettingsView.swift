@@ -73,12 +73,7 @@ struct LoginSettingsView: View {
                 Toggle("Open at Login", isOn: Binding(get: { model.enabled }, set: { model.setEnabled($0) }))
                     .labelsHidden()
                     .toggleStyle(.switch)
-                    .focusable()
-                    .onKeyPress(keys: [.space, .return], phases: .down) { _ in
-                        guard model.usable else { return .ignored }
-                        model.setEnabled(!model.enabled)
-                        return .handled
-                    }
+                    .scaleEffect(16.0 / 22.0, anchor: .trailing)
                     .disabled(!model.usable)
                     .accessibilityLabel("Open at Login")
                     .accessibilityHint(help)
