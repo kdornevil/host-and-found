@@ -27,9 +27,7 @@ final class AppDelegate: NSObject, NSApplicationDelegate, NSPopoverDelegate, NSW
         let statusItem = NSStatusBar.system.statusItem(withLength: NSStatusItem.squareLength)
         self.statusItem = statusItem
         if let button = statusItem.button {
-            let image = NSImage(systemSymbolName: "server.rack", accessibilityDescription: "Mac Server Connect")
-            image?.isTemplate = true
-            button.image = image
+            button.image = IconArtwork.menuImage()
             button.toolTip = "Mac Server Connect"
             button.setAccessibilityLabel("Mac Server Connect")
             button.target = self
