@@ -2,9 +2,11 @@
 
 Find your servers by name.
 
-Host & Found is a macOS menu bar app for opening saved SMB and VNC server addresses by name. This is a local pre-release: the initial arm64 build was verified on macOS 27.2. The bundle targets macOS 14 and later; other configurations have not been verified.
+Host & Found is a macOS menu bar app that opens saved file shares and screen-sharing connections by name.
 
 ## Build and launch
+
+The app targets macOS 14 or later. The initial build was tested on Apple silicon running macOS 27.2.
 
 With Xcode and its command-line tools selected, run from the checkout:
 
